@@ -18,7 +18,7 @@ let package = Package(
     targets: [
         .target(name: "DataChannel", dependencies: ["libdatachannel"]),
         .binaryTarget(name: "libdatachannel",
-                      url: "https://github.com/eerimoq/xcframeworks/releases/download/libdatachannel-0.31.0/libdatachannel.xcframework.zip",
-                      checksum: "961ffc16a6028ceb1b833392be64502d01b928cc1bfb754a1494b6ae8226ab39"),
+                      url: "https://github.com/eerimoq/xcframeworks/releases/download/libdatachannel-0.32.0/libdatachannel.xcframework.zip",
+                      checksum: "2aa9b3e2a8d41f8901c190eff474b2df6eccfe7eea0b4bb2bfbabfc11f0256f4"),
     ]
 )
